@@ -34765,3 +34765,4 @@ package_version_file_id,package_version_id,file_id,type,config_id,flags,archive_
 60898,83810,51295,0,1,0,1,"{""git"":{""branch"":""master"",""url"":""https://github.com/egorpugin/primitives""}}"
 60899,83811,51296,0,1,0,1,"{""git"":{""branch"":""master"",""url"":""https://github.com/egorpugin/primitives""}}"
 60900,83812,51299,0,1,0,1,"{""git"":{""branch"":""master"",""url"":""https://github.com/egorpugin/primitives""}}"
+60901,83813,53035,0,1,0,1,"{""git"":{""tag"":""v10.1.7"",""url"":""https://github.com/brainboxdotcc/DPP""}}"
