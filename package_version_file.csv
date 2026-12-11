@@ -34787,3 +34787,5 @@ package_version_file_id,package_version_id,file_id,type,config_id,flags,archive_
 60921,83833,53055,0,1,0,1,"{""git"":{""tag"":""v1.86.0"",""url"":""https://chromium.googlesource.com/external/github.com/grpc/grpc""}}"
 60922,83834,53057,0,1,0,1,"{""git"":{""tag"":""v1.86.0"",""url"":""https://chromium.googlesource.com/external/github.com/grpc/grpc""}}"
 60923,83835,53056,0,1,0,1,"{""git"":{""tag"":""v1.86.0"",""url"":""https://chromium.googlesource.com/external/github.com/grpc/grpc""}}"
+60924,83836,53058,0,1,0,1,"{""remote"":{""url"":""http://www.sqlite.org/2026/sqlite-amalgamation-3550000.zip""}}"
+60925,83837,53059,0,1,0,1,"{""remote"":{""url"":""http://www.sqlite.org/2026/sqlite-amalgamation-3550000.zip""}}"
