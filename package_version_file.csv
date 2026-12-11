@@ -34950,3 +34950,8 @@ package_version_file_id,package_version_id,file_id,type,config_id,flags,archive_
 61085,83997,53218,0,1,0,1,"{""git"":{""tag"":""v3.5.5"",""url"":""https://github.com/AcademySoftwareFoundation/openexr""}}"
 61086,83998,53219,0,1,0,1,"{""git"":{""tag"":""v3.5.5"",""url"":""https://github.com/AcademySoftwareFoundation/openexr""}}"
 61087,83999,53220,0,1,0,1,"{""git"":{""tag"":""v3.5.5"",""url"":""https://github.com/AcademySoftwareFoundation/openexr""}}"
+61088,84000,53221,0,1,0,1,"{""git"":{""tag"":""v1.3.1"",""url"":""https://github.com/awslabs/aws-c-http""}}"
+61089,84001,53222,0,1,0,1,"{""git"":{""tag"":""v1.1.4"",""url"":""https://github.com/awslabs/aws-c-io""}}"
+61090,84002,53223,0,1,0,1,"{""git"":{""tag"":""v1.1.5"",""url"":""https://github.com/awslabs/aws-c-mqtt""}}"
+61091,84003,53224,0,1,0,1,"{""git"":{""tag"":""v1.5.3"",""url"":""https://github.com/awslabs/aws-c-s3""}}"
+61092,84004,53225,0,1,0,1,"{""git"":{""tag"":""v0.44.7"",""url"":""https://github.com/awslabs/aws-crt-cpp""}}"
