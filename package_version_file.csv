@@ -35053,3 +35053,6 @@ package_version_file_id,package_version_id,file_id,type,config_id,flags,archive_
 61189,84100,53314,0,1,0,1,"{""git"":{""tag"":""1.5.5"",""url"":""https://code.videolan.org/videolan/dav1d""}}"
 61190,84102,53314,0,1,0,1,"{""git"":{""tag"":""1.5.5"",""url"":""https://code.videolan.org/videolan/dav1d""}}"
 61191,84103,53316,0,1,0,1,"{""remote"":{""url"":""https://github.com/westes/flex/releases/download/v2.7.19/flex-2.7.19.tar.gz""}}"
+61192,84104,53317,0,1,0,1,"{""git"":{""tag"":""v0.70.0"",""url"":""https://github.com/yhirose/cpp-httplib""}}"
+61193,84105,53318,0,1,0,1,"{""git"":{""tag"":""v2.4.1"",""url"":""https://github.com/zmartzone/liboauth2""}}"
+61194,84106,53319,0,1,0,1,"{""git"":{""tag"":""v3.2.2"",""url"":""https://github.com/zxing-cpp/zxing-cpp""}}"
