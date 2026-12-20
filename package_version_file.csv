@@ -35371,3 +35371,4 @@ package_version_file_id,package_version_id,file_id,type,config_id,flags,archive_
 61766,84677,53821,0,1,0,1,"{""git"":{""tag"":""v4.22.0"",""url"":""https://github.com/sqlcipher/sqlcipher""}}"
 61767,84679,53823,0,1,0,1,"{""git"":{""tag"":""v4.22.0"",""url"":""https://github.com/sqlcipher/sqlcipher""}}"
 61768,84680,53825,0,1,0,1,"{""git"":{""tag"":""v4.22.0"",""url"":""https://github.com/sqlcipher/sqlcipher""}}"
+61769,84681,53826,0,1,0,1,"{""git"":{""tag"":""3.14.1"",""url"":""https://github.com/randombit/botan""}}"
