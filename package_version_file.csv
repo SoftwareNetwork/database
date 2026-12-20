@@ -35313,3 +35313,8 @@ package_version_file_id,package_version_id,file_id,type,config_id,flags,archive_
 61707,84619,53772,0,1,0,1,"{""remote"":{""url"":""https://www.7-zip.org/a/7z2604-src.7z""}}"
 61708,84620,14921,0,1,0,1,"{""git"":{""tag"":""v3.2"",""url"":""https://github.com/agauniyal/rang""}}"
 61709,84621,53773,0,1,0,1,"{""git"":{""tag"":""v1.4.7"",""url"":""https://github.com/rhash/RHash""}}"
+61710,84622,53774,0,1,0,1,"{""git"":{""tag"":""v1.2.1"",""url"":""https://github.com/awslabs/aws-c-auth""}}"
+61711,84623,53775,0,1,0,1,"{""git"":{""tag"":""v1.0.8"",""url"":""https://github.com/awslabs/aws-c-common""}}"
+61712,84624,53776,0,1,0,1,"{""git"":{""tag"":""v1.3.2"",""url"":""https://github.com/awslabs/aws-c-http""}}"
+61713,84625,53777,0,1,0,1,"{""git"":{""tag"":""v3.3"",""url"":""https://github.com/agauniyal/rang""}}"
+61714,84626,53778,0,1,0,1,"{""git"":{""tag"":""v0.44.9"",""url"":""https://github.com/awslabs/aws-crt-cpp""}}"
